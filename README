@@ -1,44 +1,46 @@
-# Embedded Systems Lab Experiments
+# Embedded Systems Laboratory
 
-This repository contains my academic Embedded Systems lab experiments and practical implementations using Arduino UNO, ESP32, and LPC2148.
+A collection of Embedded Systems laboratory experiments completed as part of my B.Tech Electronics and Communication Engineering coursework.
+
+This repository contains practical implementations using Arduino, ESP32, and LPC2148 microcontrollers, covering embedded programming, motor control, sensor interfacing, communication protocols, multitasking, and interrupt handling.
 
 ## Experiments
 
-1. Arduino LED Blinking and Timer Delay
-2. DC Motor Direction and Speed Control using L298N
-3. Servo Motor Control
-4. Stepper Motor Control using Arduino
-5. Automatic Lamp Controller using LDR
-6. UART Communication
-7. RTOS Task Scheduling
-8. ESP32 Interrupt Handling
-9. ESP32-Based IoT Monitoring using MQTT
-10. LPC2148 Stepper Motor Interfacing
-11. LPC2148 External Interrupt Handling
+| No. | Experiment | Platform |
+|---|---|---|
+| 01 | Arduino LED Blinking with Timer | Arduino |
+| 02 | DC Motor Control using PWM | Arduino |
+| 03 | Servo Motor Control | Arduino |
+| 04 | Stepper Motor Control | Arduino |
+| 05 | Automatic Lamp Controller using LDR | Arduino |
+| 06 | UART Communication between Microcontrollers | ESP32 |
+| 07 | RTOS Task Scheduling | ESP32 |
+| 08 | Interrupt Handling | ESP32 |
+| 09 | LDR Monitoring using MQTT | ESP32 |
+| 10 | Stepper Motor Control | LPC2148 |
+| 11 | External Interrupt Handling | LPC2148 |
 
-## Concepts Covered
+## Technologies & Tools
 
-- GPIO and digital input/output
-- Timers and delays
-- PWM
-- ADC and sensor interfacing
-- Motor control
-- UART communication
-- Interrupt handling
-- RTOS fundamentals
-- MQTT and IoT communication
-- Microcontroller programming
+- **Microcontrollers:** Arduino, ESP32, LPC2148
+- **Programming Languages:** Embedded C, C++
+- **Communication Protocols:** UART, MQTT
+- **Concepts:** GPIO, PWM, ADC, Interrupts, RTOS, Sensor Interfacing
+- **Development Tools:** Arduino IDE, Keil (where applicable)
+- **Version Control:** Git and GitHub
 
-## Hardware Platforms
+## Repository Structure
 
-- Arduino UNO
-- ESP32
-- LPC2148
+Each experiment has its own folder containing:
+- Source code
+- Experiment description
+- Working principle and implementation details
 
 ## Purpose
 
-The purpose of this repository is to document my practical learning, experiment implementations, and understanding of embedded systems concepts.
+This repository documents my practical learning in embedded systems and serves as a record of the experiments performed during my undergraduate coursework.
 
-## Note
+---
 
-Source code, circuit diagrams, and experiment documentation will be added as they are organised and verified.
+*B.Tech – Electronics and Communication Engineering*  
+*Embedded Systems Laboratory*
