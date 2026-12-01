@@ -1,0 +1,44 @@
+# Embedded Systems Lab Experiments
+
+This repository contains my academic Embedded Systems lab experiments and practical implementations using Arduino UNO, ESP32, and LPC2148.
+
+## Experiments
+
+1. Arduino LED Blinking and Timer Delay
+2. DC Motor Direction and Speed Control using L298N
+3. Servo Motor Control
+4. Stepper Motor Control using Arduino
+5. Automatic Lamp Controller using LDR
+6. UART Communication
+7. RTOS Task Scheduling
+8. ESP32 Interrupt Handling
+9. ESP32-Based IoT Monitoring using MQTT
+10. LPC2148 Stepper Motor Interfacing
+11. LPC2148 External Interrupt Handling
+
+## Concepts Covered
+
+- GPIO and digital input/output
+- Timers and delays
+- PWM
+- ADC and sensor interfacing
+- Motor control
+- UART communication
+- Interrupt handling
+- RTOS fundamentals
+- MQTT and IoT communication
+- Microcontroller programming
+
+## Hardware Platforms
+
+- Arduino UNO
+- ESP32
+- LPC2148
+
+## Purpose
+
+The purpose of this repository is to document my practical learning, experiment implementations, and understanding of embedded systems concepts.
+
+## Note
+
+Source code, circuit diagrams, and experiment documentation will be added as they are organised and verified.
