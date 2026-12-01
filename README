@@ -6,19 +6,21 @@ This repository contains practical implementations using Arduino, ESP32, and LPC
 
 ## Experiments
 
+## Experiments
+
 | No. | Experiment | Platform |
 |---|---|---|
-| 01 | Arduino LED Blinking with Timer | Arduino |
-| 02 | DC Motor Control using PWM | Arduino |
-| 03 | Servo Motor Control | Arduino |
-| 04 | Stepper Motor Control | Arduino |
-| 05 | Automatic Lamp Controller using LDR | Arduino |
-| 06 | UART Communication between Microcontrollers | ESP32 |
-| 07 | RTOS Task Scheduling | ESP32 |
-| 08 | Interrupt Handling | ESP32 |
-| 09 | LDR Monitoring using MQTT | ESP32 |
-| 10 | Stepper Motor Control | LPC2148 |
-| 11 | External Interrupt Handling | LPC2148 |
+| 01 | [Arduino LED Blinking with Timer](01-arduino-led-timer/) | Arduino |
+| 02 | [DC Motor Control using PWM](02-dc-motor-pwm/) | Arduino |
+| 03 | [Servo Motor Control](03-servo-motor-control/) | Arduino |
+| 04 | [Stepper Motor Control](04-stepper-motor-control/) | Arduino |
+| 05 | [Automatic Lamp Controller using LDR](05-automatic-lamp-controller/) | Arduino |
+| 06 | [UART Communication](06-uart-communication/) | ESP32 |
+| 07 | [RTOS Task Scheduling](07-rtos-task-scheduling/) | ESP32 |
+| 08 | [ESP32 Interrupt Handling](08-esp32-interrupt-handling/) | ESP32 |
+| 09 | [LDR Monitoring using MQTT](09-esp32-ldr-mqtt-monitoring/) | ESP32 |
+| 10 | [Stepper Motor Control](10-lpc2148-stepper-motor/) | LPC2148 |
+| 11 | [External Interrupt Handling](11-lpc2148-external-interrupt/) | LPC2148 |
 
 ## Technologies & Tools
 
